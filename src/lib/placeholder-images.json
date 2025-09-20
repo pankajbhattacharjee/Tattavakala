@@ -1,3 +1,29 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "bamboo-basket",
+      "description": "A beautifully woven bamboo basket.",
+      "imageUrl": "https://picsum.photos/seed/101/400/400",
+      "imageHint": "bamboo basket"
+    },
+    {
+      "id": "ceramic-vase",
+      "description": "An elegant ceramic vase.",
+      "imageUrl": "https://picsum.photos/seed/102/400/400",
+      "imageHint": "ceramic vase"
+    },
+    {
+      "id": "handwoven-shawl",
+      "description": "A colorful handwoven shawl.",
+      "imageUrl": "https://picsum.photos/seed/103/400/400",
+      "imageHint": "woven shawl"
+    },
+    {
+      "id": "wooden-sculpture",
+      "description": "An abstract wooden sculpture.",
+      "imageUrl": "https://picsum.photos/seed/104/400/400",
+      "imageHint": "wood sculpture"
+    }
+  ]
 }
